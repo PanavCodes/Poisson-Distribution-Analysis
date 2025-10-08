@@ -83,7 +83,6 @@ rpois(20, lambda=lambda_hat)
 ---
 
 ## 📖 References  
-- Course PDFs: *Discrete Probability Distribution (P5)* and *Probability & Statistics Exp-7 (B136)*  
 - Dataset: [Balaji Operations Dataset – Kaggle](https://www.kaggle.com/datasets/mabeltanhouying/operations-dataset/data)  
 
 ---
